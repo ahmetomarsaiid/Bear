@@ -1,0 +1,14 @@
+{
+  "name": "grok-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot using Grok AI (xAI) deployed on Railway",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.2",
+    "node-fetch": "^3.3.2"
+  }
+}
